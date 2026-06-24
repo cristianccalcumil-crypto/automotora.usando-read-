@@ -1,0 +1,572 @@
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+  background-color: #0d0d0d;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+  border-bottom: 2px solid #c0392b;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #c0392b;
+  letter-spacing: 2px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.navbar-links a {
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.navbar-links a:hover {
+  background-color: #c0392b;
+  color: #fff;
+}
+
+.navbar-links a.active {
+  background-color: #c0392b;
+  color: #fff;
+}
+
+/* ===== Main Content ===== */
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  min-height: calc(100vh - 80px);
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #c0392b, #e74c3c);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(192, 57, 43, 0.4);
+}
+
+.btn-secondary {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+  border: 1px solid #444;
+}
+
+.btn-secondary:hover {
+  background-color: #3a3a3a;
+}
+
+.btn-disabled {
+  background-color: #444;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+}
+
+/* ===== Loading ===== */
+.cargando {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1rem;
+  gap: 1rem;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #2a2a2a;
+  border-top: 4px solid #c0392b;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.cargando p {
+  font-size: 1.1rem;
+  color: #888;
+}
+
+/* ===== Home/Hero ===== */
+.home {
+  text-align: center;
+}
+
+.hero {
+  padding: 4rem 1rem;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #c0392b;
+  letter-spacing: 3px;
+  margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+.hero-desc {
+  font-size: 1.05rem;
+  color: #888;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* ===== Features ===== */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+}
+
+.feature-card {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+
+.feature-card:hover {
+  border-color: #c0392b;
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+  font-size: 1.2rem;
+  color: #c0392b;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+  color: #888;
+  line-height: 1.5;
+}
+
+/* ===== Vehiculos Catalog ===== */
+.vehiculos {
+  padding: 1rem 0;
+}
+
+.vehiculos h1 {
+  font-size: 2.2rem;
+  color: #c0392b;
+  margin-bottom: 0.5rem;
+}
+
+.vehiculos-subtitle {
+  color: #888;
+  margin-bottom: 2rem;
+}
+
+.vehiculos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.vehiculo-card {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.vehiculo-card:hover {
+  border-color: #c0392b;
+  transform: translateY(-3px);
+}
+
+.vehiculo-card.agotado {
+  opacity: 0.6;
+}
+
+.vehiculo-img {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+  background-color: #111;
+}
+
+.vehiculo-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge-agotado {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #c0392b;
+  color: #fff;
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.vehiculo-info {
+  padding: 1.2rem;
+}
+
+.vehiculo-info h3 {
+  font-size: 1.2rem;
+  color: #e0e0e0;
+  margin-bottom: 0.3rem;
+}
+
+.vehiculo-año {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.vehiculo-desc {
+  color: #888;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 0.8rem;
+}
+
+.vehiculo-precio {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #c0392b;
+  margin-bottom: 1rem;
+}
+
+/* ===== Compra (Step 1) ===== */
+.compra h1 {
+  font-size: 2rem;
+  color: #c0392b;
+  margin-bottom: 2rem;
+}
+
+.compra-detalle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.compra-img img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.compra-info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.compra-año {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.compra-desc {
+  color: #888;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.compra-precio {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background-color: #0d0d0d;
+  border-radius: 8px;
+  border-left: 4px solid #c0392b;
+}
+
+.compra-precio .label {
+  color: #888;
+  font-size: 0.9rem;
+  display: block;
+}
+
+.compra-precio .valor {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #c0392b;
+}
+
+.compra-info .btn {
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== Pago (Step 2) ===== */
+.pago h1 {
+  font-size: 2rem;
+  color: #c0392b;
+  margin-bottom: 1.5rem;
+}
+
+.pago-resumen {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pago-resumen-texto {
+  color: #ccc;
+}
+
+.pago-resumen-precio {
+  font-size: 1.3rem;
+  color: #c0392b;
+}
+
+.pago-metodos {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.pago-metodo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #1a1a1a;
+  border: 2px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pago-metodo:hover {
+  border-color: #444;
+}
+
+.pago-metodo.seleccionado {
+  border-color: #c0392b;
+  background-color: #1a1a1a;
+}
+
+.metodo-icono {
+  font-size: 2rem;
+  min-width: 50px;
+  text-align: center;
+}
+
+.metodo-info {
+  flex: 1;
+}
+
+.metodo-info h3 {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  margin-bottom: 0.2rem;
+}
+
+.metodo-info p {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.metodo-check {
+  font-size: 1.5rem;
+  color: #2ecc71;
+  font-weight: 800;
+}
+
+.pago-acciones {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.pago-procesando {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  color: #888;
+}
+
+.pago-procesando .spinner {
+  width: 40px;
+  height: 40px;
+}
+
+/* ===== Confirmacion ===== */
+.confirmacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.confirmacion-card {
+  text-align: center;
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  max-width: 480px;
+  width: 100%;
+}
+
+.confirmacion-icono {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.confirmacion-card h1 {
+  font-size: 2rem;
+  color: #2ecc71;
+  margin-bottom: 1.5rem;
+}
+
+.confirmacion-vehiculo,
+.confirmacion-metodo,
+.confirmacion-monto {
+  color: #ccc;
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+}
+
+.confirmacion-mensaje {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background-color: #0d0d0d;
+  border-radius: 8px;
+  border-left: 4px solid #c0392b;
+}
+
+.confirmacion-mensaje p {
+  font-size: 1.15rem;
+  color: #e0e0e0;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ===== Error Page ===== */
+.error-page {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.error-page h2 {
+  font-size: 1.8rem;
+  color: #c0392b;
+  margin-bottom: 1rem;
+}
+
+.error-page p {
+  color: #888;
+  margin-bottom: 2rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .compra-detalle {
+    grid-template-columns: 1fr;
+  }
+
+  .vehiculos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pago-resumen {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  .pago-acciones {
+    flex-direction: column;
+  }
+
+  .navbar {
+    padding: 0.8rem 1rem;
+  }
+}
